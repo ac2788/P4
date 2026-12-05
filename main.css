@@ -1,0 +1,40 @@
+/* DEVELOPER: Ahabab Chowdhury, IS117, Fall 2026 */
+:root{--navy:#12263f;--teal:#0f766e;--teal-dark:#0b5a54;--mint:#5eead4;--bg:#f8fafc;--ink:#1e293b}
+body{background:var(--bg);color:var(--ink);font-size:clamp(1rem,.95rem + .25vw,1.125rem);line-height:1.6}
+a{color:var(--teal-dark)}
+a:hover,a:focus{color:var(--navy)}
+.site-header{background:#fff;border-bottom:3px solid var(--teal)}
+.logo{width:clamp(48px,8vw,64px);height:auto}
+.site-title{font-size:clamp(1.4rem,1rem + 2vw,2.2rem);font-weight:700;color:var(--navy);line-height:1.1}
+.site-tagline{color:#475569;font-size:clamp(.85rem,.8rem + .3vw,1.05rem)}
+.site-nav{background:var(--navy)}
+.site-nav .nav-link{color:#e2e8f0;padding:.75rem 1rem}
+.site-nav .nav-link:hover,.site-nav .nav-link:focus{color:#fff}
+.site-nav .nav-link.active{color:#fff;font-weight:700;box-shadow:inset 0 -3px 0 var(--mint)}
+.dropdown-item:active{background:var(--teal)}
+.subnav{background:#e2e8f0;border-bottom:1px solid #cbd5e1}
+.btn-primary{--bs-btn-bg:var(--teal);--bs-btn-border-color:var(--teal);--bs-btn-hover-bg:var(--teal-dark);--bs-btn-hover-border-color:var(--teal-dark);--bs-btn-active-bg:var(--teal-dark);--bs-btn-active-border-color:var(--teal-dark)}
+.btn-outline-primary{--bs-btn-color:var(--teal-dark);--bs-btn-border-color:var(--teal);--bs-btn-hover-bg:var(--teal);--bs-btn-hover-border-color:var(--teal)}
+/* home page style */
+.home .carousel-item{min-height:clamp(280px,45vw,420px)}
+.slide-1{background:linear-gradient(120deg,#12263f,#0f766e)}
+.slide-2{background:linear-gradient(120deg,#1e1b4b,#12263f)}
+.slide-3{background:linear-gradient(120deg,#134e4a,#12263f)}
+.slide-content{color:#fff;padding:clamp(2rem,6vw,4rem) clamp(3rem,8vw,6rem);text-align:center}
+.slide-content h1{font-size:clamp(1.8rem,1rem + 3.5vw,3.25rem);font-weight:700}
+.section-heading{font-weight:700;color:var(--navy)}
+.home .card{border:0;border-radius:.75rem;overflow:hidden}
+.home .card-img-top{aspect-ratio:16/10;object-fit:cover}
+/* interior page style */
+.interior main{background:#fff}
+.page-heading{color:var(--navy);font-weight:700;border-bottom:3px solid var(--mint);padding-bottom:.4rem;margin-bottom:1rem;font-size:clamp(1.6rem,1.2rem + 1.5vw,2.25rem)}
+.sidebar-title{color:var(--navy);text-transform:uppercase;letter-spacing:.05em}
+.widget{background:#f1f5f9;border:1px solid #cbd5e1}
+.project{border:1px solid #cbd5e1}
+.project .object-fit-cover{min-height:180px}
+.skill{background:var(--navy);color:#fff;font-size:1rem;font-weight:500;padding:.55em .9em}
+/* call to action + footer */
+.cta-band{background:var(--teal-dark);color:#fff}
+.site-footer{background:#0b1626;color:#e2e8f0}
+.site-footer a{color:#99f6e4}
+img{max-width:100%}
